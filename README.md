@@ -1,3 +1,11 @@
+> **🗄 Репозиторий в архиве с 04.12.2026.** Агент sysreq-стадии FNR-пайплайна poh-issue-agents; пайплайн выключен, обновлений с 19.08.2026 не было.
+>
+> **Куда смотреть теперь:**
+> - [poh-bft-writer](https://github.com/po-helper-org/poh-bft-writer) — требования к эпикам
+> - [poh-widget-bft](https://github.com/po-helper-org/poh-widget-bft) — БФТ в Element
+>
+> Реестр архивных репозиториев и причин — server-infra `docs/REPOSITORIES.md`, раздел «Архив».
+
 # poh-sysreq-agent
 
 Автономный агент системного аналитика для **sysreq-стадии** FNR-пайплайна: превращает утверждённый концепт решения (`concept.md` + вердикт дебатов) и постановку проблемы (`task.md`) в документ системных требований `system_requirements.md`, где каждое утверждение подтверждено анализом кодовой базы.
